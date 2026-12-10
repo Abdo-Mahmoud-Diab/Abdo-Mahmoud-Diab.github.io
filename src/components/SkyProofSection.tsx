@@ -50,9 +50,9 @@ export function SkyProofSection() {
                 {t.stats.map((stat) => (
                   <div
                     key={stat.label}
-                    className="rounded-2xl border border-white/10 bg-white/[0.03] p-4"
+                    className="rounded-2xl border border-white/10 bg-white/[0.03] p-4 min-w-0"
                   >
-                    <p className="font-display text-2xl sm:text-3xl font-extrabold text-white">
+                    <p className="text-2xl xl:text-[1.65rem] font-extrabold tracking-tight tabular-nums text-white">
                       <LtrToken>{stat.value}</LtrToken>
                     </p>
                     <p className="mt-1 text-xs font-medium text-[var(--text-dark-muted)]">
