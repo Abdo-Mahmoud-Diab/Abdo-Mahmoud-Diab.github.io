@@ -1,0 +1,25 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# debug
+npm-debug.log*
+
+# env
+.env*.local
+
+# local scratch / unorganized workspace media
+/3/
+/*.png
+/*.jpg
+/*.jpeg
+/*.mp3
+/*.ogg
+/.agents/

@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-12-10T12:23:10.145Z",
+  "assets": {
+    "heroPortrait": "/assets/hero-portrait.png",
+    "aiHandLeft": "/assets/ai-hand-left.png",
+    "humanHandRight": "/assets/human-hand-right.png"
+  },
+  "cv": {
+    "en": null,
+    "ar": null
+  },
+  "designs": [
+    {
+      "id": "ads-gulf-perfume-ad-visual-png",
+      "filename": "gulf-perfume-ad-visual.png",
+      "src": "/designs/ads/gulf-perfume-ad-visual.png",
+      "category": "ad-visuals",
+      "title": "Gulf Perfume Ad Visual"
+    },
+    {
+      "id": "ads-saudi-tech-product-ad-png",
+      "filename": "saudi-tech-product-ad.png",
+      "src": "/designs/ads/saudi-tech-product-ad.png",
+      "category": "ad-visuals",
+      "title": "Saudi Tech Product Ad"
+    },
+    {
+      "id": "social-cinematic-reel-cover-png",
+      "filename": "cinematic-reel-cover.png",
+      "src": "/designs/social/cinematic-reel-cover.png",
+      "category": "social",
+      "title": "Cinematic Reel Cover"
+    },
+    {
+      "id": "thumbnails-sky-documentary-thumb-png",
+      "filename": "sky-documentary-thumb.png",
+      "src": "/designs/thumbnails/sky-documentary-thumb.png",
+      "category": "thumbnails",
+      "title": "Sky Documentary Thumb"
+    }
+  ]
+}
